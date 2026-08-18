@@ -1,0 +1,35 @@
+{
+  "name": "shadowrun-mcp",
+  "version": "0.1.0",
+  "description": "Local-first stdio proxy that traps destructive MCP tool calls in a dry-run buffer and lets you review/commit/discard them from a local dashboard before they hit real infrastructure.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "bin": {
+    "shadowrun": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/ws": "^8.5.10",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pranavgawasproject/shadowrun-mcp.git"
+  }
+}
