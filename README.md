@@ -44,7 +44,7 @@ Point your agent config at the proxy instead of the real server:
 }
 ```
 
-Open `http://127.0.0.1:4040` to see pending mutations, and Commit or
+Open http://127.0.0.1:4040 to see pending mutations, and Commit or
 Discard each one. Read-only calls (`get*`, `list*`, `search*`, ...) pass
 through immediately and never appear in the dashboard.
 
@@ -74,3 +74,7 @@ heuristic, not a guarantee — see Limitations.
 ## License
 
 AGPL-3.0
+
+---
+
+*Test note: small commit pushed via Composio (2026-08-18) to verify author config.*
